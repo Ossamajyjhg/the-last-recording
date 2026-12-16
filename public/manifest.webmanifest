@@ -1,0 +1,20 @@
+{
+  "name": "THE LAST RECORDING — آخر تسجيل",
+  "short_name": "آخر تسجيل",
+  "description": "لعبة تحقيق وغموض ثلاثية الأبعاد بمنظور الشخص الأول في بلدة ميراد المعزولة. The Last Recording — a first-person 3D detective mystery.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1012",
+  "theme_color": "#0e1012",
+  "lang": "ar",
+  "dir": "auto",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

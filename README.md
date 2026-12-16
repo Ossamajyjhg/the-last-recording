@@ -1,2 +1,23 @@
-THE LAST RECORDING
-Android APK Build Project
+# THE LAST RECORDING — آخر تسجيل (PWA)
+
+لعبة تحقيق ثلاثية الأبعاد تعمل بالكامل داخل المتصفح، وقابلة للتثبيت كتطبيق وتعمل دون إنترنت بعد أول فتح.
+
+## التشغيل والنشر
+1. `npm install`
+2. للتجربة: `npm run dev`
+3. للنشر: `npm run build` ثم ارفع محتوى مجلد `dist` إلى أي استضافة HTTPS ثابتة
+   (Netlify / Cloudflare Pages / Vercel / GitHub Pages). يعمل من الجذر أو من مجلد فرعي.
+
+> التثبيت وملف العمل دون اتصال (Service Worker) يتطلبان رابط **HTTPS** (أو localhost).
+
+## التثبيت كتطبيق
+- **أندرويد (Chrome):** افتح الرابط ← قائمة ⋮ ← «تثبيت التطبيق» / «Add to Home screen».
+- **آيفون (Safari):** افتح الرابط ← زر المشاركة ← «إضافة إلى الشاشة الرئيسية».
+- **الحاسوب (Chrome/Edge):** أيقونة التثبيت في شريط العنوان.
+
+## ما أُضيف
+- `public/manifest.webmanifest` + `public/icons/*` (أيقونات التطبيق).
+- `public/sw.js`: تخزين مؤقت للعمل دون إنترنت، وتحديث تلقائي عند نشر نسخة جديدة.
+- تسجيل الـ Service Worker في `src/main.tsx` (في نسخة الإنتاج فقط).
+- `base: './'` في `vite.config.ts` ليعمل من أي مسار.
+- الحفظ يتم في المتصفح (localStorage) على الجهاز نفسه.

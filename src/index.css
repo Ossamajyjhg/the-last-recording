@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-charcoal: #0e1012;
+    --surface-panel: #171a1e;
+    --surface-elevated: #20242a;
+    --text-ivory: #ede6d6;
+    --text-muted: #9e9788;
+    --accent-amber: #d4943a;
+    --accent-crimson: #a84239;
+    --border-hairline: rgba(237, 230, 214, 0.12);
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--bg-charcoal);
+    color: var(--text-ivory);
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-display-ar {
+  font-family: 'Amiri', 'Cairo', Tahoma, sans-serif;
+}
+
+.font-body-en {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-body-ar {
+  font-family: 'Cairo', system-ui, Tahoma, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars inside modals only */
+.detective-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.detective-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+.detective-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 148, 58, 0.35);
+  border-radius: 3px;
+}

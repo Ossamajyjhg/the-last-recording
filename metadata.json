@@ -1,0 +1,6 @@
+{
+  "name": "The Last Recording — آخر تسجيل",
+  "description": "A first-person 3D detective mystery investigation set in the isolated town of Mirad, featuring bilingual Arabic and English support, offline exploration, cassette forensics, puzzles, and an interactive investigation board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
